@@ -1,0 +1,2091 @@
+{
+  "eventTitle": "Jaypee Wrapped 2026",
+  "totalResponses": 41,
+  "totalQuestions": 30,
+  "people": [
+    {
+      "id": "akhil-ramachandran",
+      "name": "Akhil Ramachandran",
+      "totalVotesReceived": 151,
+      "winsCount": 6,
+      "nominationsCount": 27,
+      "wonCategories": [
+        "Q04",
+        "Q08",
+        "Q15",
+        "Q16",
+        "Q18",
+        "Q27"
+      ]
+    },
+    {
+      "id": "vineet-verma",
+      "name": "Vineet Verma",
+      "totalVotesReceived": 146,
+      "winsCount": 5,
+      "nominationsCount": 13,
+      "wonCategories": [
+        "Q05",
+        "Q11",
+        "Q22",
+        "Q23",
+        "Q28"
+      ]
+    },
+    {
+      "id": "kiran-das",
+      "name": "Kiran Das",
+      "totalVotesReceived": 91,
+      "winsCount": 3,
+      "nominationsCount": 19,
+      "wonCategories": [
+        "Q01",
+        "Q25",
+        "Q26"
+      ]
+    },
+    {
+      "id": "ashish-bhaskar",
+      "name": "Ashish Bhaskar",
+      "totalVotesReceived": 82,
+      "winsCount": 3,
+      "nominationsCount": 19,
+      "wonCategories": [
+        "Q12",
+        "Q17",
+        "Q19"
+      ]
+    },
+    {
+      "id": "antil-panwar",
+      "name": "Antil Panwar",
+      "totalVotesReceived": 66,
+      "winsCount": 3,
+      "nominationsCount": 15,
+      "wonCategories": [
+        "Q02",
+        "Q03",
+        "Q08"
+      ]
+    },
+    {
+      "id": "harshit-singh-mahara",
+      "name": "Harshit Singh Mahara",
+      "totalVotesReceived": 100,
+      "winsCount": 2,
+      "nominationsCount": 21,
+      "wonCategories": [
+        "Q20",
+        "Q24"
+      ]
+    },
+    {
+      "id": "prashant-singh",
+      "name": "Prashant Singh",
+      "totalVotesReceived": 59,
+      "winsCount": 2,
+      "nominationsCount": 18,
+      "wonCategories": [
+        "Q14",
+        "Q21"
+      ]
+    },
+    {
+      "id": "shubham-shrivastava",
+      "name": "Shubham Shrivastava",
+      "totalVotesReceived": 52,
+      "winsCount": 2,
+      "nominationsCount": 11,
+      "wonCategories": [
+        "Q07",
+        "Q30"
+      ]
+    },
+    {
+      "id": "dev-verma",
+      "name": "Dev Verma",
+      "totalVotesReceived": 39,
+      "winsCount": 2,
+      "nominationsCount": 12,
+      "wonCategories": [
+        "Q06",
+        "Q09"
+      ]
+    },
+    {
+      "id": "ashish-chaudhary",
+      "name": "Ashish Chaudhary",
+      "totalVotesReceived": 81,
+      "winsCount": 1,
+      "nominationsCount": 23,
+      "wonCategories": [
+        "Q29"
+      ]
+    },
+    {
+      "id": "umesh-kashyap",
+      "name": "Umesh Kashyap",
+      "totalVotesReceived": 66,
+      "winsCount": 1,
+      "nominationsCount": 18,
+      "wonCategories": [
+        "Q13"
+      ]
+    },
+    {
+      "id": "gaurav-mishra",
+      "name": "Gaurav Mishra",
+      "totalVotesReceived": 29,
+      "winsCount": 1,
+      "nominationsCount": 13,
+      "wonCategories": [
+        "Q10"
+      ]
+    },
+    {
+      "id": "arun-kumar",
+      "name": "Arun Kumar",
+      "totalVotesReceived": 29,
+      "winsCount": 0,
+      "nominationsCount": 17,
+      "wonCategories": []
+    },
+    {
+      "id": "harshita-chaudhary",
+      "name": "Harshita Chaudhary",
+      "totalVotesReceived": 26,
+      "winsCount": 0,
+      "nominationsCount": 12,
+      "wonCategories": []
+    },
+    {
+      "id": "ishaan-gupta",
+      "name": "Ishaan Gupta",
+      "totalVotesReceived": 26,
+      "winsCount": 0,
+      "nominationsCount": 15,
+      "wonCategories": []
+    },
+    {
+      "id": "ekansh-mittal",
+      "name": "Ekansh Mittal",
+      "totalVotesReceived": 18,
+      "winsCount": 0,
+      "nominationsCount": 12,
+      "wonCategories": []
+    },
+    {
+      "id": "gourav-giri",
+      "name": "Gourav Giri",
+      "totalVotesReceived": 18,
+      "winsCount": 0,
+      "nominationsCount": 9,
+      "wonCategories": []
+    },
+    {
+      "id": "akhilesh-gupta",
+      "name": "Akhilesh Gupta",
+      "totalVotesReceived": 17,
+      "winsCount": 0,
+      "nominationsCount": 12,
+      "wonCategories": []
+    },
+    {
+      "id": "priya-kumari",
+      "name": "Priya Kumari",
+      "totalVotesReceived": 16,
+      "winsCount": 0,
+      "nominationsCount": 13,
+      "wonCategories": []
+    },
+    {
+      "id": "jalaj-mishra",
+      "name": "Jalaj Mishra",
+      "totalVotesReceived": 15,
+      "winsCount": 0,
+      "nominationsCount": 11,
+      "wonCategories": []
+    },
+    {
+      "id": "khushi-tyagi",
+      "name": "Khushi Tyagi",
+      "totalVotesReceived": 15,
+      "winsCount": 0,
+      "nominationsCount": 11,
+      "wonCategories": []
+    },
+    {
+      "id": "neeraj-singh",
+      "name": "Neeraj Singh",
+      "totalVotesReceived": 15,
+      "winsCount": 0,
+      "nominationsCount": 13,
+      "wonCategories": []
+    },
+    {
+      "id": "priyanshu-jha",
+      "name": "Priyanshu Jha",
+      "totalVotesReceived": 14,
+      "winsCount": 0,
+      "nominationsCount": 10,
+      "wonCategories": []
+    },
+    {
+      "id": "radhika-chauhan",
+      "name": "Radhika Chauhan",
+      "totalVotesReceived": 13,
+      "winsCount": 0,
+      "nominationsCount": 8,
+      "wonCategories": []
+    },
+    {
+      "id": "himadri-sharma",
+      "name": "Himadri Sharma",
+      "totalVotesReceived": 11,
+      "winsCount": 0,
+      "nominationsCount": 9,
+      "wonCategories": []
+    },
+    {
+      "id": "srishti",
+      "name": "Srishti",
+      "totalVotesReceived": 11,
+      "winsCount": 0,
+      "nominationsCount": 8,
+      "wonCategories": []
+    },
+    {
+      "id": "ashish-singh",
+      "name": "Ashish Singh",
+      "totalVotesReceived": 8,
+      "winsCount": 0,
+      "nominationsCount": 6,
+      "wonCategories": []
+    },
+    {
+      "id": "ravinder",
+      "name": "Ravinder",
+      "totalVotesReceived": 8,
+      "winsCount": 0,
+      "nominationsCount": 7,
+      "wonCategories": []
+    },
+    {
+      "id": "vansh-gupta",
+      "name": "Vansh Gupta",
+      "totalVotesReceived": 8,
+      "winsCount": 0,
+      "nominationsCount": 6,
+      "wonCategories": []
+    }
+  ],
+  "questions": [
+    {
+      "index": 1,
+      "id": "q01",
+      "column": "G",
+      "emoji": "😴",
+      "rawQuestion": "😴 The Sleeping Beauty of Jaypee: Is saal ka Sleeping Beauty kaun? (Neend ka brand ambassador)",
+      "title": "The Sleeping Beauty of Jaypee",
+      "shortTitle": "SLEEPING BEAUTY",
+      "subtitle": "Is saal ka Sleeping Beauty kaun? (Neend ka brand ambassador)",
+      "totalVotes": 41,
+      "totalUniqueNominees": 11,
+      "isTie": false,
+      "marginVotes": 17,
+      "winners": [
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 22,
+          "percentage": 53.7,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 22,
+          "percentage": 53.7,
+          "isWinner": true
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 5,
+          "percentage": 12.2,
+          "isWinner": false
+        },
+        {
+          "id": "priya-kumari",
+          "name": "Priya Kumari",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "radhika-chauhan",
+          "name": "Radhika Chauhan",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "jalaj-mishra",
+          "name": "Jalaj Mishra",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "q02",
+      "column": "H",
+      "emoji": "☕",
+      "rawQuestion": "☕ Chai/Coffee Addict of the Year: Kiske chai/coffee cups ka count sabse zyada?",
+      "title": "Chai/Coffee Addict of the Year",
+      "shortTitle": "CHAI/COFFEE ADDICT",
+      "subtitle": "Kiske chai/coffee cups ka count sabse zyada?",
+      "totalVotes": 41,
+      "totalUniqueNominees": 16,
+      "isTie": false,
+      "marginVotes": 8,
+      "winners": [
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 14,
+          "percentage": 34.1,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 14,
+          "percentage": 34.1,
+          "isWinner": true
+        },
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 6,
+          "percentage": 14.6,
+          "isWinner": false
+        },
+        {
+          "id": "harshita-chaudhary",
+          "name": "Harshita Chaudhary",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "ekansh-mittal",
+          "name": "Ekansh Mittal",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "q03",
+      "column": "I",
+      "emoji": "🐦",
+      "rawQuestion": "🐦 The Early Bird: Office mein sabse pehle kaun pahunchta hai?",
+      "title": "The Early Bird",
+      "shortTitle": "EARLY BIRD",
+      "subtitle": "Office mein sabse pehle kaun pahunchta hai?",
+      "totalVotes": 41,
+      "totalUniqueNominees": 8,
+      "isTie": false,
+      "marginVotes": 9,
+      "winners": [
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 17,
+          "percentage": 41.5,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 17,
+          "percentage": 41.5,
+          "isWinner": true
+        },
+        {
+          "id": "ishaan-gupta",
+          "name": "Ishaan Gupta",
+          "votes": 8,
+          "percentage": 19.5,
+          "isWinner": false
+        },
+        {
+          "id": "umesh-kashyap",
+          "name": "Umesh Kashyap",
+          "votes": 7,
+          "percentage": 17.1,
+          "isWinner": false
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "q04",
+      "column": "J",
+      "emoji": "⏰",
+      "rawQuestion": "⏰ Mr./Ms. \"Just 5 Minutes\": \"Bas 5 minute mein pahunch raha hoon\" kaun bolta hai?",
+      "title": "Mr./Ms. \"Just 5 Minutes\"",
+      "shortTitle": "MR./MS. \"JUST 5 MINUTES\"",
+      "subtitle": "\"Bas 5 minute mein pahunch raha hoon\" kaun bolta hai?",
+      "totalVotes": 41,
+      "totalUniqueNominees": 9,
+      "isTie": false,
+      "marginVotes": 29,
+      "winners": [
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 31,
+          "percentage": 75.6,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 31,
+          "percentage": 75.6,
+          "isWinner": true
+        },
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "priyanshu-jha",
+          "name": "Priyanshu Jha",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 1,
+          "percentage": 2.4,
+          "isWinner": false
+        },
+        {
+          "id": "dev-verma",
+          "name": "Dev Verma",
+          "votes": 1,
+          "percentage": 2.4,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "q05",
+      "column": "K",
+      "emoji": "👀",
+      "rawQuestion": "👀 The Silent Observer: Bolta kam hai, dekhta sab hai. Office ka walking CCTV.",
+      "title": "The Silent Observer",
+      "shortTitle": "SILENT OBSERVER",
+      "subtitle": "Bolta kam hai, dekhta sab hai. Office ka walking CCTV.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 15,
+      "isTie": false,
+      "marginVotes": 16,
+      "winners": [
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 19,
+          "percentage": 46.3,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 19,
+          "percentage": 46.3,
+          "isWinner": true
+        },
+        {
+          "id": "gourav-giri",
+          "name": "Gourav Giri",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "shubham-shrivastava",
+          "name": "Shubham Shrivastava",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "arun-kumar",
+          "name": "Arun Kumar",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "q06",
+      "column": "L",
+      "emoji": "💻",
+      "rawQuestion": "💻 \"Mere Machine Pe Toh Chal Raha Tha\" Award: Bug aaya? \"Mere paas toh sahi chal raha hai.\"",
+      "title": "\"Mere Machine Pe Toh Chal Raha Tha\" Award",
+      "shortTitle": "\"MERE MACHINE PE TOH CHAL RAHA THA\"",
+      "subtitle": "Bug aaya? \"Mere paas toh sahi chal raha hai.\"",
+      "totalVotes": 41,
+      "totalUniqueNominees": 17,
+      "isTie": false,
+      "marginVotes": 8,
+      "winners": [
+        {
+          "id": "dev-verma",
+          "name": "Dev Verma",
+          "votes": 13,
+          "percentage": 31.7,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "dev-verma",
+          "name": "Dev Verma",
+          "votes": 13,
+          "percentage": 31.7,
+          "isWinner": true
+        },
+        {
+          "id": "gourav-giri",
+          "name": "Gourav Giri",
+          "votes": 5,
+          "percentage": 12.2,
+          "isWinner": false
+        },
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "akhilesh-gupta",
+          "name": "Akhilesh Gupta",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "harshita-chaudhary",
+          "name": "Harshita Chaudhary",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "q07",
+      "column": "M",
+      "emoji": "🎭",
+      "rawQuestion": "🎭 Comedy King/Queen: Iske one-liners ke aage stand-up comedians bhi chup.",
+      "title": "Comedy King/Queen",
+      "shortTitle": "COMEDY KING/QUEEN",
+      "subtitle": "Iske one-liners ke aage stand-up comedians bhi chup.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 9,
+      "isTie": false,
+      "marginVotes": 9,
+      "winners": [
+        {
+          "id": "shubham-shrivastava",
+          "name": "Shubham Shrivastava",
+          "votes": 17,
+          "percentage": 41.5,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "shubham-shrivastava",
+          "name": "Shubham Shrivastava",
+          "votes": 17,
+          "percentage": 41.5,
+          "isWinner": true
+        },
+        {
+          "id": "arun-kumar",
+          "name": "Arun Kumar",
+          "votes": 8,
+          "percentage": 19.5,
+          "isWinner": false
+        },
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 5,
+          "percentage": 12.2,
+          "isWinner": false
+        },
+        {
+          "id": "harshita-chaudhary",
+          "name": "Harshita Chaudhary",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "umesh-kashyap",
+          "name": "Umesh Kashyap",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "q08",
+      "column": "N",
+      "emoji": "🍕",
+      "rawQuestion": "🍕 Top Foodie: Khaane ki baat par sabse pehle \"main aa raha hoon\" kaun bolta hai?",
+      "title": "Top Foodie",
+      "shortTitle": "TOP FOODIE",
+      "subtitle": "Khaane ki baat par sabse pehle \"main aa raha hoon\" kaun bolta hai?",
+      "totalVotes": 41,
+      "totalUniqueNominees": 16,
+      "isTie": true,
+      "marginVotes": 1,
+      "winners": [
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 8,
+          "percentage": 19.5,
+          "isWinner": true
+        },
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 8,
+          "percentage": 19.5,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 8,
+          "percentage": 19.5,
+          "isWinner": true
+        },
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 8,
+          "percentage": 19.5,
+          "isWinner": true
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 7,
+          "percentage": 17.1,
+          "isWinner": false
+        },
+        {
+          "id": "shubham-shrivastava",
+          "name": "Shubham Shrivastava",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "arun-kumar",
+          "name": "Arun Kumar",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "q09",
+      "column": "O",
+      "emoji": "📡",
+      "rawQuestion": "📡 The Gossip Radar: Office ki breaking news, news channel se pehle yahan milti hai.",
+      "title": "The Gossip Radar",
+      "shortTitle": "GOSSIP RADAR",
+      "subtitle": "Office ki breaking news, news channel se pehle yahan milti hai.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 12,
+      "isTie": false,
+      "marginVotes": 5,
+      "winners": [
+        {
+          "id": "dev-verma",
+          "name": "Dev Verma",
+          "votes": 11,
+          "percentage": 26.8,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "dev-verma",
+          "name": "Dev Verma",
+          "votes": 11,
+          "percentage": 26.8,
+          "isWinner": true
+        },
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 6,
+          "percentage": 14.6,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 6,
+          "percentage": 14.6,
+          "isWinner": false
+        },
+        {
+          "id": "harshita-chaudhary",
+          "name": "Harshita Chaudhary",
+          "votes": 5,
+          "percentage": 12.2,
+          "isWinner": false
+        },
+        {
+          "id": "umesh-kashyap",
+          "name": "Umesh Kashyap",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "q10",
+      "column": "P",
+      "emoji": "🎬",
+      "rawQuestion": "🎬 The Most Dramatic Person: Chhoti si baat ko poori web series bana deta hai.",
+      "title": "The Most Dramatic Person",
+      "shortTitle": "MOST DRAMATIC PERSON",
+      "subtitle": "Chhoti si baat ko poori web series bana deta hai.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 17,
+      "isTie": false,
+      "marginVotes": 1,
+      "winners": [
+        {
+          "id": "gaurav-mishra",
+          "name": "Gaurav Mishra",
+          "votes": 7,
+          "percentage": 17.1,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "gaurav-mishra",
+          "name": "Gaurav Mishra",
+          "votes": 7,
+          "percentage": 17.1,
+          "isWinner": true
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 6,
+          "percentage": 14.6,
+          "isWinner": false
+        },
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "arun-kumar",
+          "name": "Arun Kumar",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "srishti",
+          "name": "Srishti",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "q11",
+      "column": "Q",
+      "emoji": "🧘",
+      "rawQuestion": "🧘 The Calm Soul (Shaant Aatma of Jaypee): Gussa kya hota hai, inhe pata hi nahi.",
+      "title": "The Calm Soul (Shaant Aatma of Jaypee)",
+      "shortTitle": "CALM SOUL",
+      "subtitle": "Gussa kya hota hai, inhe pata hi nahi.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 12,
+      "isTie": false,
+      "marginVotes": 13,
+      "winners": [
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 22,
+          "percentage": 53.7,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 22,
+          "percentage": 53.7,
+          "isWinner": true
+        },
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 9,
+          "percentage": 22.0,
+          "isWinner": false
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 1,
+          "percentage": 2.4,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-singh",
+          "name": "Ashish Singh",
+          "votes": 1,
+          "percentage": 2.4,
+          "isWinner": false
+        },
+        {
+          "id": "gourav-giri",
+          "name": "Gourav Giri",
+          "votes": 1,
+          "percentage": 2.4,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "q12",
+      "column": "R",
+      "emoji": "😎",
+      "rawQuestion": "😎 The Most Stylish: Office mein bhi fashion week chal raha hai.",
+      "title": "The Most Stylish",
+      "shortTitle": "MOST STYLISH",
+      "subtitle": "Office mein bhi fashion week chal raha hai.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 9,
+      "isTie": false,
+      "marginVotes": 4,
+      "winners": [
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 14,
+          "percentage": 34.1,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 14,
+          "percentage": 34.1,
+          "isWinner": true
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 10,
+          "percentage": 24.4,
+          "isWinner": false
+        },
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 6,
+          "percentage": 14.6,
+          "isWinner": false
+        },
+        {
+          "id": "umesh-kashyap",
+          "name": "Umesh Kashyap",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "id": "q13",
+      "column": "S",
+      "emoji": "🧠",
+      "rawQuestion": "🧠 The Gyaan Guru: Bina maange gyaan, free home delivery ke saath.",
+      "title": "The Gyaan Guru",
+      "shortTitle": "GYAAN GURU",
+      "subtitle": "Bina maange gyaan, free home delivery ke saath.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 11,
+      "isTie": false,
+      "marginVotes": 24,
+      "winners": [
+        {
+          "id": "umesh-kashyap",
+          "name": "Umesh Kashyap",
+          "votes": 27,
+          "percentage": 65.9,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "umesh-kashyap",
+          "name": "Umesh Kashyap",
+          "votes": 27,
+          "percentage": 65.9,
+          "isWinner": true
+        },
+        {
+          "id": "gaurav-mishra",
+          "name": "Gaurav Mishra",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "arun-kumar",
+          "name": "Arun Kumar",
+          "votes": 1,
+          "percentage": 2.4,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "id": "q14",
+      "column": "T",
+      "emoji": "📱",
+      "rawQuestion": "📱 The Phone Addict: Phone inke haath se kabhi nahi chhootta",
+      "title": "The Phone Addict",
+      "shortTitle": "PHONE ADDICT",
+      "subtitle": "Phone inke haath se kabhi nahi chhootta",
+      "totalVotes": 41,
+      "totalUniqueNominees": 14,
+      "isTie": false,
+      "marginVotes": 17,
+      "winners": [
+        {
+          "id": "prashant-singh",
+          "name": "Prashant Singh",
+          "votes": 21,
+          "percentage": 51.2,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "prashant-singh",
+          "name": "Prashant Singh",
+          "votes": 21,
+          "percentage": 51.2,
+          "isWinner": true
+        },
+        {
+          "id": "dev-verma",
+          "name": "Dev Verma",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "radhika-chauhan",
+          "name": "Radhika Chauhan",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "himadri-sharma",
+          "name": "Himadri Sharma",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "khushi-tyagi",
+          "name": "Khushi Tyagi",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "id": "q15",
+      "column": "U",
+      "emoji": "🎉",
+      "rawQuestion": "🎉 The Party Starter: \"Chalo kuch plan karte hain\" ka original author.",
+      "title": "The Party Starter",
+      "shortTitle": "PARTY STARTER",
+      "subtitle": "\"Chalo kuch plan karte hain\" ka original author.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 12,
+      "isTie": false,
+      "marginVotes": 3,
+      "winners": [
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 10,
+          "percentage": 24.4,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 10,
+          "percentage": 24.4,
+          "isWinner": true
+        },
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 7,
+          "percentage": 17.1,
+          "isWinner": false
+        },
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 7,
+          "percentage": 17.1,
+          "isWinner": false
+        },
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 6,
+          "percentage": 14.6,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "id": "q16",
+      "column": "V",
+      "emoji": "🏅",
+      "rawQuestion": "🏅 Fun Friday MVP (Best Player): Game koi bhi ho, jeet inki hi hoti hai.",
+      "title": "Fun Friday MVP (Best Player)",
+      "shortTitle": "FUN FRIDAY MVP",
+      "subtitle": "Game koi bhi ho, jeet inki hi hoti hai.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 12,
+      "isTie": false,
+      "marginVotes": 16,
+      "winners": [
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 21,
+          "percentage": 51.2,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 21,
+          "percentage": 51.2,
+          "isWinner": true
+        },
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 5,
+          "percentage": 12.2,
+          "isWinner": false
+        },
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 5,
+          "percentage": 12.2,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 1,
+          "percentage": 2.4,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "id": "q17",
+      "column": "W",
+      "emoji": "📸",
+      "rawQuestion": "📸 The Most Photogenic: Har team photo mein perfect. Baaki sabki aankh band.",
+      "title": "The Most Photogenic",
+      "shortTitle": "MOST PHOTOGENIC",
+      "subtitle": "Har team photo mein perfect. Baaki sabki aankh band.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 13,
+      "isTie": false,
+      "marginVotes": 5,
+      "winners": [
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 12,
+          "percentage": 29.3,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 12,
+          "percentage": 29.3,
+          "isWinner": true
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 7,
+          "percentage": 17.1,
+          "isWinner": false
+        },
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 5,
+          "percentage": 12.2,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "id": "q18",
+      "column": "X",
+      "emoji": "🎯",
+      "rawQuestion": "🎯 The Seedha Sadha Bol Bachchan: Dil mein jo, zubaan pe wahi. Filter ka naam bhi nahi jaante.",
+      "title": "The Seedha Sadha Bol Bachchan",
+      "shortTitle": "SEEDHA SADHA BOL BACHCHAN",
+      "subtitle": "Dil mein jo, zubaan pe wahi. Filter ka naam bhi nahi jaante.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 19,
+      "isTie": false,
+      "marginVotes": 4,
+      "winners": [
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 8,
+          "percentage": 19.5,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 8,
+          "percentage": 19.5,
+          "isWinner": true
+        },
+        {
+          "id": "gaurav-mishra",
+          "name": "Gaurav Mishra",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "arun-kumar",
+          "name": "Arun Kumar",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "id": "q19",
+      "column": "Y",
+      "emoji": "🪴",
+      "rawQuestion": "🪴 The Desk Decorator: Desk nahi, mini Pinterest board hai.",
+      "title": "The Desk Decorator",
+      "shortTitle": "DESK DECORATOR",
+      "subtitle": "Desk nahi, mini Pinterest board hai.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 11,
+      "isTie": false,
+      "marginVotes": 3,
+      "winners": [
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 14,
+          "percentage": 34.1,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 14,
+          "percentage": 34.1,
+          "isWinner": true
+        },
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 11,
+          "percentage": 26.8,
+          "isWinner": false
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "id": "q20",
+      "column": "Z",
+      "emoji": "👨‍🍳",
+      "rawQuestion": "👨‍🍳 The Wannabe Chef: Recipe ghanta bhar sunayega, khilayega kabhi nahi.",
+      "title": "The Wannabe Chef",
+      "shortTitle": "WANNABE CHEF",
+      "subtitle": "Recipe ghanta bhar sunayega, khilayega kabhi nahi.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 15,
+      "isTie": false,
+      "marginVotes": 3,
+      "winners": [
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 14,
+          "percentage": 34.1,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 14,
+          "percentage": 34.1,
+          "isWinner": true
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 11,
+          "percentage": 26.8,
+          "isWinner": false
+        },
+        {
+          "id": "ekansh-mittal",
+          "name": "Ekansh Mittal",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "neeraj-singh",
+          "name": "Neeraj Singh",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 1,
+          "percentage": 2.4,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "id": "q21",
+      "column": "AA",
+      "emoji": "🏋️",
+      "rawQuestion": "🏋️ The Fitness Freak: Gym iska doosra ghar, protein iska pehla pyaar.",
+      "title": "The Fitness Freak",
+      "shortTitle": "FITNESS FREAK",
+      "subtitle": "Gym iska doosra ghar, protein iska pehla pyaar.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 15,
+      "isTie": false,
+      "marginVotes": 1,
+      "winners": [
+        {
+          "id": "prashant-singh",
+          "name": "Prashant Singh",
+          "votes": 10,
+          "percentage": 24.4,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "prashant-singh",
+          "name": "Prashant Singh",
+          "votes": 10,
+          "percentage": 24.4,
+          "isWinner": true
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 9,
+          "percentage": 22.0,
+          "isWinner": false
+        },
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 8,
+          "percentage": 19.5,
+          "isWinner": false
+        },
+        {
+          "id": "gaurav-mishra",
+          "name": "Gaurav Mishra",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "id": "q22",
+      "column": "AB",
+      "emoji": "♟️",
+      "rawQuestion": "♟️ The Fun Friday Chanakya: Game shuru hone se pehle hi plan ready, aur loophole bhi.",
+      "title": "The Fun Friday Chanakya",
+      "shortTitle": "FUN FRIDAY CHANAKYA",
+      "subtitle": "Game shuru hone se pehle hi plan ready, aur loophole bhi.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 10,
+      "isTie": false,
+      "marginVotes": 13,
+      "winners": [
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 19,
+          "percentage": 46.3,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 19,
+          "percentage": 46.3,
+          "isWinner": true
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 6,
+          "percentage": 14.6,
+          "isWinner": false
+        },
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 6,
+          "percentage": 14.6,
+          "isWinner": false
+        },
+        {
+          "id": "gaurav-mishra",
+          "name": "Gaurav Mishra",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "arun-kumar",
+          "name": "Arun Kumar",
+          "votes": 1,
+          "percentage": 2.4,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "id": "q23",
+      "column": "AC",
+      "emoji": "🤗",
+      "rawQuestion": "🤗 The Sabka Caretaker: \"Khaana khaya? Ghar pahunche?\" Sabka dhyan inhi ko rehta hai.",
+      "title": "The Sabka Caretaker",
+      "shortTitle": "SABKA CARETAKER",
+      "subtitle": "\"Khaana khaya? Ghar pahunche?\" Sabka dhyan inhi ko rehta hai.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 9,
+      "isTie": false,
+      "marginVotes": 28,
+      "winners": [
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 30,
+          "percentage": 73.2,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 30,
+          "percentage": 73.2,
+          "isWinner": true
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "khushi-tyagi",
+          "name": "Khushi Tyagi",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "prashant-singh",
+          "name": "Prashant Singh",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 1,
+          "percentage": 2.4,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "id": "q24",
+      "column": "AD",
+      "emoji": "🧠🎉",
+      "rawQuestion": "🧠🎉 The Fun Friday Mastermind: Ideas aur games ki chalti-phirti factory.",
+      "title": "The Fun Friday Mastermind",
+      "shortTitle": "FUN FRIDAY MASTERMIND",
+      "subtitle": "Ideas aur games ki chalti-phirti factory.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 8,
+      "isTie": false,
+      "marginVotes": 18,
+      "winners": [
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 26,
+          "percentage": 63.4,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 26,
+          "percentage": 63.4,
+          "isWinner": true
+        },
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 8,
+          "percentage": 19.5,
+          "isWinner": false
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 1,
+          "percentage": 2.4,
+          "isWinner": false
+        },
+        {
+          "id": "ekansh-mittal",
+          "name": "Ekansh Mittal",
+          "votes": 1,
+          "percentage": 2.4,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "id": "q25",
+      "column": "AE",
+      "emoji": "📅",
+      "rawQuestion": "📅 The Plan Cancel Specialist: \"Pakka aa raha hoon\" bolte hain, aur last minute pe \"yaar, kuch kaam aa gaya.\"",
+      "title": "The Plan Cancel Specialist",
+      "shortTitle": "PLAN CANCEL SPECIALIST",
+      "subtitle": "\"Pakka aa raha hoon\" bolte hain, aur last minute pe \"yaar, kuch kaam aa gaya.\"",
+      "totalVotes": 41,
+      "totalUniqueNominees": 15,
+      "isTie": false,
+      "marginVotes": 2,
+      "winners": [
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 9,
+          "percentage": 22.0,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 9,
+          "percentage": 22.0,
+          "isWinner": true
+        },
+        {
+          "id": "umesh-kashyap",
+          "name": "Umesh Kashyap",
+          "votes": 7,
+          "percentage": 17.1,
+          "isWinner": false
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-singh",
+          "name": "Ashish Singh",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "id": "q26",
+      "column": "AF",
+      "emoji": "🎁",
+      "rawQuestion": "🎁 The Surprise Package: Kab kya kar de, khud bhagwan ko bhi nahi pata.",
+      "title": "The Surprise Package",
+      "shortTitle": "SURPRISE PACKAGE",
+      "subtitle": "Kab kya kar de, khud bhagwan ko bhi nahi pata.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 18,
+      "isTie": false,
+      "marginVotes": 3,
+      "winners": [
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 7,
+          "percentage": 17.1,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 7,
+          "percentage": 17.1,
+          "isWinner": true
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "gourav-giri",
+          "name": "Gourav Giri",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "id": "q27",
+      "column": "AG",
+      "emoji": "🥗",
+      "rawQuestion": "🥗 The \"Monday Se Pakka\" Dieter: Diet ka plan har Sunday ko banta hai, aur Monday ko gayab.",
+      "title": "The \"Monday Se Pakka\" Dieter",
+      "shortTitle": "\"MONDAY SE PAKKA\" DIETER",
+      "subtitle": "Diet ka plan har Sunday ko banta hai, aur Monday ko gayab.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 17,
+      "isTie": false,
+      "marginVotes": 4,
+      "winners": [
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 10,
+          "percentage": 24.4,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 10,
+          "percentage": 24.4,
+          "isWinner": true
+        },
+        {
+          "id": "prashant-singh",
+          "name": "Prashant Singh",
+          "votes": 6,
+          "percentage": 14.6,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "akhilesh-gupta",
+          "name": "Akhilesh Gupta",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        },
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "id": "q28",
+      "column": "AH",
+      "emoji": "😏",
+      "rawQuestion": "😏 The Sarcasm Specialist: Taareef bhi aisi karte hain ki samajhne mein 2 minute lagte hain.",
+      "title": "The Sarcasm Specialist",
+      "shortTitle": "SARCASM SPECIALIST",
+      "subtitle": "Taareef bhi aisi karte hain ki samajhne mein 2 minute lagte hain.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 9,
+      "isTie": false,
+      "marginVotes": 18,
+      "winners": [
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 23,
+          "percentage": 56.1,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 23,
+          "percentage": 56.1,
+          "isWinner": true
+        },
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 5,
+          "percentage": 12.2,
+          "isWinner": false
+        },
+        {
+          "id": "akhil-ramachandran",
+          "name": "Akhil Ramachandran",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "ishaan-gupta",
+          "name": "Ishaan Gupta",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "id": "q29",
+      "column": "AI",
+      "emoji": "⏳",
+      "rawQuestion": "⏳ The \"Kal Kar Lenge\": Kaam aaj ka, par plan kal ka. Deadline ke aas paas full speed.",
+      "title": "The \"Kal Kar Lenge\"",
+      "shortTitle": "\"KAL KAR LENGE\"",
+      "subtitle": "Kaam aaj ka, par plan kal ka. Deadline ke aas paas full speed.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 17,
+      "isTie": false,
+      "marginVotes": 4,
+      "winners": [
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 9,
+          "percentage": 22.0,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "ashish-chaudhary",
+          "name": "Ashish Chaudhary",
+          "votes": 9,
+          "percentage": 22.0,
+          "isWinner": true
+        },
+        {
+          "id": "kiran-das",
+          "name": "Kiran Das",
+          "votes": 5,
+          "percentage": 12.2,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "prashant-singh",
+          "name": "Prashant Singh",
+          "votes": 4,
+          "percentage": 9.8,
+          "isWinner": false
+        },
+        {
+          "id": "antil-panwar",
+          "name": "Antil Panwar",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "id": "q30",
+      "column": "AJ",
+      "emoji": "🌟",
+      "rawQuestion": "🌟 The Rockstar of the Year: Jisne 2026 ko hamare liye yaadgaar bana diya.",
+      "title": "The Rockstar of the Year",
+      "shortTitle": "ROCKSTAR",
+      "subtitle": "Jisne 2026 ko hamare liye yaadgaar bana diya.",
+      "totalVotes": 41,
+      "totalUniqueNominees": 12,
+      "isTie": false,
+      "marginVotes": 14,
+      "winners": [
+        {
+          "id": "shubham-shrivastava",
+          "name": "Shubham Shrivastava",
+          "votes": 20,
+          "percentage": 48.8,
+          "isWinner": true
+        }
+      ],
+      "nominees": [
+        {
+          "id": "shubham-shrivastava",
+          "name": "Shubham Shrivastava",
+          "votes": 20,
+          "percentage": 48.8,
+          "isWinner": true
+        },
+        {
+          "id": "harshit-singh-mahara",
+          "name": "Harshit Singh Mahara",
+          "votes": 6,
+          "percentage": 14.6,
+          "isWinner": false
+        },
+        {
+          "id": "ashish-bhaskar",
+          "name": "Ashish Bhaskar",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "vineet-verma",
+          "name": "Vineet Verma",
+          "votes": 3,
+          "percentage": 7.3,
+          "isWinner": false
+        },
+        {
+          "id": "srishti",
+          "name": "Srishti",
+          "votes": 2,
+          "percentage": 4.9,
+          "isWinner": false
+        }
+      ]
+    }
+  ]
+}
