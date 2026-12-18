@@ -64,20 +64,31 @@ export function getInitials(name: string): string {
 }
 
 /**
- * Returns the top 5 nominees ordered from LAST place (#5) up to #1 (Winner).
+ * Returns the top 5 nominees ordered from LAST place up to #1 (Winner).
+ * When multiple winners tie for #1, runners-up are ranked 2, 3, 4...
+ * and all winners are grouped into a single #1 step so both winners show together.
  */
 export function getSequentialNomineesFromLast(
   question: Question
 ): RankedNominee[] {
   const topList = question.nominees.slice(0, 5);
+  const winners = topList.filter((n) => n.isWinner);
+  const runnersUp = topList.filter((n) => !n.isWinner);
 
-  const ranked: RankedNominee[] = topList.map((n, idx) => ({
+  const rankedRunnersUp: RankedNominee[] = runnersUp.map((n, idx) => ({
     ...n,
-    rank: idx + 1,
+    rank: idx + 2,
   }));
 
-  // Reverse so presentation starts from LAST (#5 -> #4 -> #3 -> #2 -> #1)
-  return ranked.reverse();
+  const winnerList = winners.length > 0 ? winners : topList.slice(0, 1);
+  const winnerStep: RankedNominee = {
+    ...winnerList[0],
+    rank: 1,
+    coNominees: winnerList,
+  };
+
+  // Reverse so presentation starts from LAST (#4/#5 -> ... -> #2 -> #1)
+  return [winnerStep, ...rankedRunnersUp].reverse();
 }
 
 const QUESTION_THEMES = [

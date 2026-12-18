@@ -7,7 +7,8 @@ export interface Nominee {
 }
 
 export interface RankedNominee extends Nominee {
-  rank: number; // 1 = winner, N = last among displayed nominees
+  rank: number; // 1 = winner(s), N = last among displayed nominees
+  coNominees?: Nominee[]; // present when multiple winners share rank #1
 }
 
 export interface Question {

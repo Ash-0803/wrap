@@ -91,10 +91,10 @@ export const WinnerReveal: React.FC<WinnerRevealProps> = ({
     };
   }, [question.id, enableConfetti]);
 
-  const podium = question.nominees.slice(0, 4);
+  const podium = question.nominees.slice(0, question.winners.length > 1 ? 5 : 4);
 
   const marginBadge = question.isTie
-    ? `Co-Winners • ${question.winners.length}-Way Tie`
+    ? `It’s a Tie! • ${question.winners.length}-Way Deadlock`
     : question.marginVotes >= 15
     ? `Landslide • +${question.marginVotes} votes ahead`
     : question.marginVotes === 1
@@ -251,7 +251,7 @@ export const WinnerReveal: React.FC<WinnerRevealProps> = ({
           >
             <div className="inline-flex items-center gap-2 text-xs font-mono-tabular uppercase tracking-[0.24em] text-amber-300">
               <Sparkles className="h-3.5 w-3.5" />
-              <span>{question.isTie ? '2026 Co-Winners' : '2026 Award Winner'}</span>
+              <span>{question.isTie ? 'It’s a Tie! • 2026 Co-Winners' : '2026 Award Winner'}</span>
             </div>
 
             <p className="mt-2 text-sm sm:text-base text-stone-400">
@@ -289,10 +289,13 @@ export const WinnerReveal: React.FC<WinnerRevealProps> = ({
                   const pUrl =
                     resolvePersonRealPhoto(nom.id, nom.name, media) ??
                     resolvePersonCaricPhoto(nom.id, nom.name, media);
+                  const displayRank = nom.isWinner
+                    ? 1
+                    : idx + 1 - Math.max(0, question.winners.length - 1);
                   return (
                     <div key={nom.id} className="flex items-center gap-3">
                       <span className="w-5 font-mono-tabular text-xs text-stone-400">
-                        #{idx + 1}
+                        #{displayRank}
                       </span>
                       <div className="h-7 w-7 shrink-0 overflow-hidden rounded-full ring-1 ring-white/20">
                         <PersonAvatar
